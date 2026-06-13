@@ -48,7 +48,3 @@
 | 设计 | 平面视觉、UI/UX、电商视觉、插画、动效视频、用户研究 |
 | 销售 | 外贸、B2B 销售、大客户(KA)、渠道招商、教育销售、SaaS BD |
 | 咨询 | 商业分析、战略分析、管培生、行业研究、项目管理(PMO)、商业分析(BA) |
-
----
-
-项目地址（GitHub）：https://github.com/ruiyiYang0122/offer_catcher_agent
