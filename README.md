@@ -1,6 +1,6 @@
 # 「Offer 捕手」学生求职匹配智能体
 
-> 方案说明 ｜ 三步闭环：录入档案 → 智能匹配 → 简历优化
+> 体验链接: https://offer-catcher-agent.vercel.app/
 
 ## 一、问题诊断
 
