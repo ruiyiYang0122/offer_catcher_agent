@@ -1,6 +1,7 @@
 # 「Offer 捕手」学生求职匹配智能体
 
 > 体验链接: https://offer-catcher-agent.vercel.app/
+> 在线Demo托管于海外平台Vercel，中国大陆网络环境下访问可能受限，如打开异常请尝试切换网络环境
 
 ## 一、问题诊断
 
